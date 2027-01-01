@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Custom Animated Cyberpunk Hero SVG -->
+<!-- Custom Animated Monochrome Hero SVG -->
 <a href="https://aminejhilel.netlify.app/">
-  <img src="./assets/hero.svg" width="100%" alt="Mohamed Amine Jhilel — Full-Stack Developer & UI/UX Designer" />
+  <img src="./assets/hero-pro.svg" width="100%" alt="Mohamed Amine Jhilel — Full-Stack Developer & UI/UX Designer" />
 </a>
 
 <br/>
@@ -28,7 +28,7 @@
 </div>
 
 <!-- Animated Laser Divider -->
-<img src="./assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg?v=2" width="100%" alt="Divider" />
 
 ### ⚡ Interactive Developer Terminal
 
@@ -44,7 +44,7 @@
 - 🌐 **Live Portfolio:** [aminejhilel.netlify.app](https://aminejhilel.netlify.app/)
 
 <!-- Animated Laser Divider -->
-<img src="./assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg?v=2" width="100%" alt="Divider" />
 
 ### 🛠️ Tech Stack & Toolbox
 
@@ -58,7 +58,7 @@
 </div>
 
 <!-- Animated Laser Divider -->
-<img src="./assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg?v=2" width="100%" alt="Divider" />
 
 ### 🚀 Featured Projects
 
@@ -114,7 +114,7 @@
 </table>
 
 <!-- Animated Laser Divider -->
-<img src="./assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg?v=2" width="100%" alt="Divider" />
 
 ### 📊 GitHub Analytics & Trophies
 
@@ -138,7 +138,7 @@
 </div>
 
 <!-- Animated Laser Divider -->
-<img src="./assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg?v=2" width="100%" alt="Divider" />
 
 <div align="center">
 
@@ -158,6 +158,6 @@
 </p>
 
 <!-- Custom Animated Footer Wave -->
-<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
+<img src="./assets/footer.svg?v=2" width="100%" alt="Footer Wave" />
 
 </div>
