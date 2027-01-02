@@ -1,5 +1,5 @@
 <div align="center">
-------
+--
 <!-- Custom Animated Monochrome Hero SVG -->
 <a href="https://aminejhilel.netlify.app/">
   <img src="./assets/hero-pro.svg" width="100%" alt="Mohamed Amine Jhilel — Full-Stack Developer & UI/UX Designer" />
